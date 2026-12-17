@@ -1,0 +1,38 @@
+{
+ "name": "Biomorfo IA",
+ "short_name": "Biomorfo IA",
+ "lang": "pt-BR",
+ "dir": "ltr",
+ "description": "Pesquisa em regeneração óssea digital: escaneamento intraoral + tomografia, no próprio aparelho.",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#111315",
+ "theme_color": "#111315",
+ "categories": [
+  "medical",
+  "education",
+  "utilities"
+ ],
+ "icons": [
+  {
+   "src": "icones/icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icones/icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icones/icone-mascaravel-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
